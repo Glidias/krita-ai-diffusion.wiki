@@ -7,7 +7,7 @@ https://gist.github.com/Glidias/bfdbd56e297b3d69a1d5a02b1d923c2d
 
 Provides similar functionality to the Points Editor in https://github.com/kijai/ComfyUI-segment-anything-2/tree/main, but within Krita itself!
 
-This is the first widget, which is useable in Krita for supplying the points for SAM2 segmentation!
+This is the first widget, which is useable in Krita for supplying the points for SAM2 segmentation.
 
 - Click to add point (positive or negative depending on radio option)
 - SHIFT+Click to add other complement point pair (negative or positive depending on radio option)
@@ -16,7 +16,7 @@ This is the first widget, which is useable in Krita for supplying the points for
 
 You can save/load points to/from json file.
 
-Click on Okay/Close to auto-save results for next open session. Okay will conentioally send results to any workflow (if any). Close should conventionally ignore/abort workflows but still auto-save the results for use later. Close the window directly with X corner to avoid auto-saving results.
+Click on Okay/Close to auto-save results for next open session. Okay will typically send results to any workflow (if any). Close should conventionally ignore/abort workflows but will still auto-save the results for use later. Close the window directly with X corner to avoid auto-saving results.
 
 
 ## Usage in Krita:
