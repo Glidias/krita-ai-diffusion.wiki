@@ -1,6 +1,6 @@
 <img width="797" height="632" alt="image" src="https://github.com/user-attachments/assets/6deea79d-d7bb-4322-bca8-6598a3bad022" />
 
-Executable standalone script at :
+Executable standalone script at (can bind to Ten Scripts hotkey or run via Scripter):
 https://gist.github.com/Glidias/bfdbd56e297b3d69a1d5a02b1d923c2d
 
 ## Usage:
