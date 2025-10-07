@@ -16,7 +16,7 @@ This is the first widget proposed, which is useable in Krita for supplying the p
 
 You can save/load points to/from json file.
 
-Click on Okay/Close to auto-save positions for next open session. Okay will typically send results to any workflow (if any). Close should conventionally ignore/abort workflows but will still auto-save the positions for use later. Close the window directly with X corner to avoid auto-saving positions.
+Click on Okay/Close to auto-save positions for next open session. Okay will typically send results to any current workflow in context (if any). Close should conventionally ignore/abort workflows but will still auto-save the positions for use later. Close the window directly with X corner to avoid auto-saving positions.
 
 
 ## Usage in Krita:
