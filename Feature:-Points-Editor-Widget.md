@@ -7,7 +7,7 @@ https://gist.github.com/Glidias/bfdbd56e297b3d69a1d5a02b1d923c2d
 
 Provides similar functionality to the Points Editor in https://github.com/kijai/ComfyUI-segment-anything-2/tree/main, but within Krita itself!
 
-This is the first widget, which is useable in Krita for supplying the points for SAM2 segmentation.
+This is the first widget proposed, which is useable in Krita for supplying the points for SAM2 segmentation workflows.
 
 - Click to add point (positive or negative depending on radio option)
 - SHIFT+Click to add other complement point pair (negative or positive depending on radio option)
