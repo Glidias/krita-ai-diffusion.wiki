@@ -1,4 +1,4 @@
-<img width="825" height="736" alt="image" src="https://github.com/user-attachments/assets/5aa25a83-5adc-4ea9-9517-111805dde0ed" />
+<img width="797" height="632" alt="image" src="https://github.com/user-attachments/assets/6deea79d-d7bb-4322-bca8-6598a3bad022" />
 
 Executable standalone script at :
 https://gist.github.com/Glidias/bfdbd56e297b3d69a1d5a02b1d923c2d
