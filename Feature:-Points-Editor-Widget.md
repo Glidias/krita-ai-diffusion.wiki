@@ -6,6 +6,17 @@ https://gist.github.com/Glidias/bfdbd56e297b3d69a1d5a02b1d923c2d
 Updated script for SeC2 Segmentations instead:
 https://gist.github.com/Glidias/0e1f0e98eee3e70ec1be2893a0f50407
 
+> Krita api doc
+> https://apidoc.krita.maou-maou.fr/
+>
+> This script uses PointsEditorDialog to collect positive and negative points from user interface in Krita to help run segmentation on current playback-range frames in Krita document
+> and immediately replacing the frames in the currently selected transparency mask layer with the segmentation results from a ComfyUI SecNode video segmentation's api node workflow.
+> For animation, the currently selected transparency mask layer keyframe is used to determine what frame to use, and any drawn mask pixels can also used to supplement the selection points with reference bounding box/mask to influence the results.
+> The current document Selection (if any), can also be used to determine either reference bounding box/mask instead of the drawn mask pixels 
+>
+> See `# Save meta.json` comment line for customisable options (currently hardcoded)
+
+
 ## Usage:
 
 Provides similar functionality to the Points Editor in https://github.com/kijai/ComfyUI-segment-anything-2/tree/main, but within Krita itself!
