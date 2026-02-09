@@ -33,7 +33,7 @@ You can save/load points to/from json file.
 Click on Okay/Close to auto-save positions for next open session. Okay will typically send results to any current workflow in context (if any). Close should conventionally ignore/abort workflows but will still auto-save the positions for use later. Close the window directly with X corner to avoid auto-saving positions.
 
 
-## Usage in Krita:
+## Usage in Krita AI Diffusion:
 
 There will be support to add other useful quality-of-life helper menu extension widgets/functions later to various parameter input fields for custom workflow execution (Graph section). (eg. Color selector, prompt file loader, randomise, etc.). A small dropdown button is available at the right hand side of the input field for opening up extra dialog widgets to help retrieve and set up specific parameter values for each respective parameter.
 
