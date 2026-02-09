@@ -1,9 +1,11 @@
 <img width="797" height="632" alt="image" src="https://github.com/user-attachments/assets/6deea79d-d7bb-4322-bca8-6598a3bad022" />
 
-Executable standalone script at (can bind to Ten Scripts hotkey or run via Scripter):
+Executable standalone script at (can bind to Ten Scripts hotkey or run via Scripter)
+ (NOTE: Doesn't require krita-ai-diffusion plugin.)
+:
 https://gist.github.com/Glidias/bfdbd56e297b3d69a1d5a02b1d923c2d
 
-Updated script for SeC2 Segmentations instead: (NOTE: Doesn't require krita-ai-diffusion plugin.)
+Updated script for use in SeC2 Segmentations as well:
 https://gist.github.com/Glidias/0e1f0e98eee3e70ec1be2893a0f50407
 
 > Krita api doc
