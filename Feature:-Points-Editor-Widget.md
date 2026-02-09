@@ -3,6 +3,9 @@
 Executable standalone script at (can bind to Ten Scripts hotkey or run via Scripter):
 https://gist.github.com/Glidias/bfdbd56e297b3d69a1d5a02b1d923c2d
 
+Updated script for SeC2 Segmentations instead:
+https://gist.github.com/Glidias/0e1f0e98eee3e70ec1be2893a0f50407
+
 ## Usage:
 
 Provides similar functionality to the Points Editor in https://github.com/kijai/ComfyUI-segment-anything-2/tree/main, but within Krita itself!
