@@ -5,9 +5,6 @@ Executable standalone script at (can bind to Ten Scripts hotkey or run via Scrip
 :
 https://gist.github.com/Glidias/bfdbd56e297b3d69a1d5a02b1d923c2d
 
-> Krita api doc
-> https://apidoc.krita.maou-maou.fr/
->
 > This script uses PointsEditorDialog to collect positive and negative points from user interface in Krita to help run segmentation on current playback-range frames in Krita document
 > and immediately replacing the frames in the currently selected transparency mask layer with the segmentation results from a ComfyUI SecNode video segmentation's api node workflow.
 > For animation, the current selected transparency mask layer's keyframe at playback head position is used to determine what reference frame to use (from it's Paint Layer), and any drawn mask pixels on that layer can also used to supplement the selection points with reference bounding box/mask to influence the results.
